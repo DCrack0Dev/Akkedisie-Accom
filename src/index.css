@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-asphalt: #2B2B2B;
+  --color-road-black: #121212;
+  --color-road-yellow: #FFC300;
+  --color-stop-red: #D62828;
+  --color-safety-green: #2A9D8F;
+  --color-road-grey: #F5F5F5;
+  
+  --shadow-road: 0 10px 30px -5px rgba(0, 0, 0, 0.3);
+  --shadow-road-hover: 0 20px 40px -10px rgba(0, 0, 0, 0.4);
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.8s ease-out forwards;
+}
